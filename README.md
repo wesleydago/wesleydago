@@ -1,12 +1,14 @@
 # Olá, eu sou Wesley Dagoberto 👋
 
-**Estudante de Ciência de Dados com foco em risco e score de crédito.**
+**Formado em Ciência de Dados, com foco em risco e score de crédito.**
 
 Estou construindo um portfólio em **modelagem de risco de crédito**: da análise exploratória ao scorecard,
 passando por métricas de risco e boas práticas de validação. Cada projeto evolui em versões, e eu
 documento o que aprendi em cada uma.
 
-🎯 Buscando oportunidade como **Analista de Dados** ou **Cientista de Dados Júnior**, de preferência em **crédito e risco**.
+🏆 Participando do **SuperHackathon 2026** (Oracle, PoD Academy e 4C Digital), num desafio de recuperação de crédito com score, machine learning e agentes de IA.
+
+🎯 Buscando oportunidade como **Cientista de Dados Júnior**, **Analista de Dados** ou **Trainee**, de preferência em **crédito e risco**.
 
 ---
 
@@ -32,9 +34,9 @@ fora do domínio, remoção de duplicados e tratamento de outliers de salário.
 
 ### 🤖 Chatbot com LLM e Streamlit
 Chatbot com interface em Streamlit e integração com a API da OpenAI (GPT-4o), com memória da conversa
-usando `st.session_state`.
+usando `st.session_state`, publicado no Streamlit Community Cloud.
 
-`Python` `Streamlit` `OpenAI API` · [Ver repositório →](https://github.com/wesleydago/projeto_chatbot_streamlit)
+`Python` `Streamlit` `OpenAI API` · [Ver repositório →](https://github.com/wesleydago/projeto_chatbot_streamlit) · [Abrir o app →](https://projetochatbotappwesleydagoberto.streamlit.app)
 
 ---
 
@@ -52,7 +54,7 @@ usando `st.session_state`.
 
 ---
 
-## 📚 Em estudo agora
+## 📚 Aprofundando agora
 
 | Tema | O que estou aprendendo |
 |---|---|
